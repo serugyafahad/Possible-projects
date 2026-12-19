@@ -2,11 +2,26 @@
 
 A portfolio of independent software ideas reserved for future exploration after **Venus Msingi** reaches its agreed completion milestone.
 
-These are concept dossiers, not active development projects. Each project has its own folder so its purpose, boundaries, risks and possible roadmap can evolve independently without competing with Msingi.
+These are concept dossiers, not active development projects. Each concept has its own folder so its purpose, boundaries, open questions and possible discovery path can evolve independently.
 
-## Portfolio
+## First concept portfolio
 
-| Project | Concept | Current status |
+These six concepts were discussed as the initial future-project ideas and are now recorded separately:
+
+| Project | Concept | Status |
+|---|---|---|
+| [LifeOS](projects/lifeos/README.md) | AI-assisted personal operating system and private productivity workspace | Future exploration |
+| [EarthOS](projects/earthos/README.md) | Interactive digital representation of Earth and its systems | Future exploration |
+| [DevPilot](projects/devpilot/README.md) | AI software-engineering laboratory and repository collaborator | Future exploration |
+| [OpenLearn](projects/openlearn/README.md) | Interactive education, learning paths and simulations | Future exploration |
+| [GridMind](projects/gridmind/README.md) | Energy-system intelligence, analysis and coordination | Future exploration |
+| [DataSphere](projects/datasphere/README.md) | General-purpose data preparation, analysis and intelligence platform | Future exploration |
+
+## Existing project concepts
+
+These were already represented in this repository and are preserved as separate future explorations:
+
+| Project | Concept | Status |
 |---|---|---|
 | [Dataviz](projects/dataviz/README.md) | Statistical data analysis and visualisation toolkit | Future exploration |
 | [CosmosLab](projects/cosmoslab/README.md) | Interactive universe and astrophysics simulator | Future exploration |
@@ -17,15 +32,17 @@ These are concept dossiers, not active development projects. Each project has it
 
 ## Priority rule
 
-**Venus Msingi is the active priority.** Work in this repository is intentionally deferred until Msingi is done. Do not interpret a concept document, folder, proposed stack or roadmap as approval to begin implementation.
+**Venus Msingi is the active priority.** Work in this repository is intentionally deferred until Msingi is done. These folders preserve ideas for later; they are not approval to begin implementation, launch parallel development or divert time from Msingi.
 
-## How this repository is organised
+GridMind must be evaluated against Msingi before any future activation so that the two energy-related concepts do not become accidental duplicates.
 
-- `projects/<project>/README.md` — project brief, goals, boundaries, differentiators and exploration roadmap.
+## Repository structure
+
+- `projects/<project>/README.md` — concept brief, possible capabilities, boundaries, open questions and provisional exploration sequence.
 - `docs/PORTFOLIO.md` — cross-project overview and prioritisation rules.
 - `docs/WORKFLOW.md` — how future exploration and implementation should be handled.
 
-Each project should eventually receive its own product specification, architecture decisions, validation plan, risk register and changelog before implementation begins. Those documents should be created when the project is selected, not prematurely copied as if technical decisions were already validated.
+Each project should receive its own product specification, architecture decisions, validation plan, risk register and changelog only when it is selected for discovery. Do not create technical commitments prematurely.
 
 ## Status vocabulary
 
