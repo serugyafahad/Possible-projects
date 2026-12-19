@@ -2,9 +2,29 @@
 
 ## Purpose
 
-Preserve promising project ideas in one place while keeping them separate from the active Venus Msingi programme.
+Preserve promising project ideas in one place while keeping them separate from the active Venus Msingi programme. Every entry in this repository is currently a deferred concept, not an active engineering commitment.
 
-## Projects
+## First concept portfolio
+
+### LifeOS
+An AI-assisted personal operating system and private workspace for organising knowledge, tasks, routines, goals and user-approved workflows. Key discovery areas: privacy, user control, integrations and a narrow first use case.
+
+### EarthOS
+An interactive digital representation of Earth that could combine geographic, environmental, infrastructure and time-based datasets. Key discovery areas: scientific provenance, data licensing, uncertainty and a focused initial use case.
+
+### DevPilot
+An AI software-engineering laboratory for repository understanding, planning, code changes, tests and maintenance. Key discovery areas: safe execution, approval boundaries, measurable differentiation and auditable actions.
+
+### OpenLearn
+An interactive learning platform combining structured lessons, worked examples, assessments and simulations. Key discovery areas: initial learner group, subject focus, content quality, offline access and learning effectiveness.
+
+### GridMind
+An energy-system intelligence and analysis concept for understanding assets, demand, generation, storage and network conditions. It must be compared carefully with Venus Msingi before activation. Monitoring and decision support are the initial conceptual boundary; no autonomous safety-critical control is implied.
+
+### DataSphere
+A general-purpose data preparation, analysis and intelligence platform. It must be differentiated from the existing Dataviz concept and other established data tools before a first use case is selected.
+
+## Existing project concepts
 
 ### Dataviz
 A statistics-first visualisation toolkit for exploratory analysis, statistical charts, grouped data and clear presentation of results. It should support both common plots and advanced statistical visualisations, with accurate data handling and useful interaction.
@@ -26,14 +46,15 @@ A Windows-oriented Android device and package management utility. Its discovery 
 
 ## Portfolio rules
 
-1. Venus Msingi remains the active priority until the user explicitly changes that priority.
-2. These projects remain deferred; no implementation work should be started merely because this repository exists.
+1. Venus Msingi remains the active priority until the user explicitly changes that priority or confirms its agreed completion milestone.
+2. All concepts in this repository remain deferred. Do not start coding, prototyping or release work merely because a folder exists.
 3. Keep each project in its own folder and maintain its own history and decisions.
 4. Reuse shared libraries only after a real need and boundary have been demonstrated. Avoid forcing all projects into one platform or architecture.
-5. Validate user needs, technical feasibility, licensing and maintenance costs before selecting a project.
+5. Validate user needs, technical feasibility, licensing, safety and maintenance costs before selecting a project.
 6. Preserve existing repositories and functionality if a future project continues work already started elsewhere.
 7. Mark every proposed feature and technology as provisional until tested.
+8. Resolve potential overlap explicitly: GridMind versus Msingi, DataSphere versus Dataviz, and CircuitBench versus EngineeringLab.
 
 ## Selection gate
 
-A project moves from Future exploration to Discovery only when the user explicitly selects it after Msingi. Before implementation, prepare a product specification, architecture, risk register, validation plan, milestone roadmap and initial test strategy.
+A project moves from **Future exploration** to **Discovery** only when the user explicitly selects it after Msingi. Before implementation, prepare a project-specific product specification, architecture, risk register, validation plan, milestone roadmap and initial test strategy.
