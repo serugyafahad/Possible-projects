@@ -54,3 +54,7 @@ Each project should receive its own product specification, architecture decision
 - **Released:** a version has been packaged and published.
 
 See [Portfolio](docs/PORTFOLIO.md) and [Workflow](docs/WORKFLOW.md).
+
+## Rights and licensing
+
+No repository licence has been selected. These concept briefs are reserved planning material, not a grant of rights to redistribute, modify or commercialize the ideas or documents. Do not add a blanket open-source licence without an explicit project decision.
